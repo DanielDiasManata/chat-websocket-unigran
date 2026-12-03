@@ -1,0 +1,22 @@
+{
+  "mensagens": [
+    {
+      "sender": "Daniel Dias Manata",
+      "message": "Ok",
+      "color": "lime",
+      "dataHora": "2026-12-03T14:12:48.608Z"
+    },
+    {
+      "sender": "Daniel Dias Manata",
+      "message": "Ola",
+      "color": "lime",
+      "dataHora": "2026-12-03T14:13:17.559Z"
+    },
+    {
+      "sender": "Karina",
+      "message": "Ola",
+      "color": "lime",
+      "dataHora": "2026-12-03T14:13:22.050Z"
+    }
+  ]
+}
